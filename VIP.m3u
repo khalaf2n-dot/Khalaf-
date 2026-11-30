@@ -6,7 +6,7 @@ http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/158960.ts
 #EXTINF:-1 tvg-id="" tvg-name="bein sport 4k]" tvg-logo="https://raw.githubusercontent.com/khalaf2n-dot/Khalaf-/refs/heads/main/Bein4k.jpeg" group-title="|4K|", bein sport 4k
 http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/158961.ts
 #EXTINF:-1 tvg-id="" tvg-name="bein sport [4K]" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/52/BeIN_4K_logo.jpg" group-title="|4K|", bein sport 4K UHD HDR
-https://alok.mohamedabomalek632.workers.dev:443/624.ts
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fd/IRIB_FARATAR_UHD.png" group-title="4k",irib_4k
 https://live-aburayhan1103.telewebion.net/ek/faratar/live/2160p/index.m3u8
 #EXTINF:-1 tvg-logo="https://lovenature.com/wp-content/uploads/2020/08/love-nature-logo_peacock.png" group-title="4k",Love_Nature_4K
